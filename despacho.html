@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataClean - Lavandería Universal SAS | Despacho</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>DataClean - Lavandería Universal SAS</h1>
+    <nav>
+        <a href="index.html" class="tab">Dashboard</a>
+        <a href="lavado.html" class="tab">Lavado</a>
+        <a href="despacho.html" class="tab active">Despacho</a>
+    </nav>
+
+  </header>
+
+  <section class="filters">
+    <div class="filter-group">
+      <select id="cliente">
+        <option>Cliente</option>
+        <option>Cliente 1</option>
+        <option>Cliente 2</option>
+      </select>
+    </div>
+    <button class="filter-btn">🔍</button>
+  </section>
+
+  <section class="turnos">
+    <button class="turno-btn active">Mañana</button>
+    <button class="turno-btn">Tarde</button>
+    <button class="turno-btn">Noche</button>
+  </section>
+
+  <section class="tabla-section">
+    <table id="tablaDespacho">
+      <thead>
+        <tr>
+          <th>Fecha 🔽</th>
+          <th>Remisión</th>
+          <th>Kilos</th>
+          <th>Infecto</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>29/07/2025</td>
+          <td>000001</td>
+          <td>250</td>
+          <td>40</td>
+          <td>700</td>
+        </tr>
+        <tr>
+          <td>30/07/2025</td>
+          <td>000002</td>
+          <td>100</td>
+          <td>10</td>
+          <td>330</td>
+        </tr>
+        <tr>
+          <td>31/07/2025</td>
+          <td>000003</td>
+          <td>300</td>
+          <td>10</td>
+          <td>370</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="total-section">
+    <table class="total-tabla">
+      <tr>
+        <th>Total Día</th>
+        <td id="totalDia">1400</td>
+      </tr>
+    </table>
+  </section>
+
+  <script src="despacho.js"></script>
+</body>
+</html>

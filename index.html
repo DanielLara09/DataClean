@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataClean - Lavandería Universal SAS</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="chart.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>DataClean - Lavandería Universal SAS</h1>
+        <nav>
+            <a href="index.html" class="tab active">Dashboard</a>
+            <a href="lavado.html" class="tab">Lavado</a>
+            <a href="despacho.html" class="tab">Despacho</a>
+        </nav>
+
+    </header>
+
+    <section class="filters">
+        <div class="filter-group">
+            <input type="date" id="fecha">
+        </div>
+        <div class="filter-group">
+            <select id="cliente">
+                <option>Cliente</option>
+                <option>Cliente 1</option>
+                <option>Cliente 2</option>
+            </select>
+        </div>
+        <button class="filter-btn">🔍</button>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Kilos Lavados</h3>
+            <p class="valor">1.000KG</p>
+        </div>
+        <div class="card">
+            <h3>Kilos Despachado</h3>
+            <p class="valor">1.000KG</p>
+        </div>
+    </section>
+
+    <section class="charts">
+        <div class="chart-container">
+            <canvas id="barChart"></canvas>
+        </div>
+        <div class="chart-container">
+            <canvas id="pieChart"></canvas>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
